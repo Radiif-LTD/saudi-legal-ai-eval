@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "radiif-legal-eval"
+version = "0.1.0"
+description = "Toolkit for testing legal AI models against Saudi law"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.9"
+authors = [{name = "Radiif"}]
+
+[project.urls]
+Homepage = "https://radiif.com"
+
+[tool.setuptools]
+packages = ["radiif_legal_eval"]

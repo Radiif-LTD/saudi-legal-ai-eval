@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Radiif Saudi legal test item",
+  "type": "object",
+  "required": ["id", "check", "question", "gold_answer", "gold_citations"],
+  "properties": {
+    "id": {"type": "string"},
+    "check": {"type": "integer", "minimum": 1, "maximum": 10, "description": "See CHECKS.md"},
+    "question": {"type": "string"},
+    "gold_answer": {"type": "string"},
+    "gold_citations": {"type": "array", "items": {"type": "object", "required": ["article"],
+      "properties": {"law": {"type": "string"}, "article": {"type": "integer"}}}},
+    "reviewed_by": {"type": "string", "description": "Role of the human reviewer, e.g. Saudi-licensed lawyer"}
+  }
+}
